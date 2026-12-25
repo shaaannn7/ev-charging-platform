@@ -1,0 +1,7 @@
+name: brand_config
+description: Runtime brand configuration and AMOLED dark design tokens for [BRAND_NAME].
+version: 0.1.0
+publish_to: none
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'

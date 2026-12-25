@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #090A0C;
+  --surface: #121418;
+  --elevated: #1A1D22;
+  --text: #F5F6F7;
+  --muted: #9299A3;
+  --accent: #8AE0A3;
+  --on-accent: #090A0C;
+  --warning: #F5B95C;
+  --error: #F07878;
+  --border: #272C33;
+  --input-outline: #6E7785;
+
+  /* Custom motion curves (emil-design-eng) */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+}
+
+html,
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: ui-sans-serif, system-ui, sans-serif;
+}
+
+.pressable {
+  transition: transform 140ms var(--ease-out), background-color 160ms ease, color 160ms ease;
+}
+
+.pressable:active {
+  transform: scale(0.97);
+}
+
+.pressable:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pressable {
+    transition: background-color 120ms ease, color 120ms ease;
+  }
+  .pressable:active {
+    transform: none;
+  }
+}

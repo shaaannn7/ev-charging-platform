@@ -1,0 +1,52 @@
+# Dependencies & package managers
+node_modules/
+.pnpm-store/
+.dart_tool/
+.pub-cache/
+.pub/
+
+# Build outputs
+dist/
+build/
+.next/
+out/
+coverage/
+*.tsbuildinfo
+
+# Environment & secrets (NEVER commit real secrets)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.jks
+*.keystore
+key.properties
+service-account*.json
+
+# Flutter / Android / iOS generated artifacts
+*.apk
+*.aab
+*.ipa
+apps/mobile/android/local.properties
+apps/mobile/.flutter-plugins*
+apps/mobile/.packages
+
+# Logs & temporary files
+*.log
+npm-debug.log*
+pnpm-debug.log*
+.turbo/
+.cache/
+tmp/
+
+# Backups & local DB dumps
+infra/backups/*.dump
+infra/backups/*.sql
+infra/backups/*.enc
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

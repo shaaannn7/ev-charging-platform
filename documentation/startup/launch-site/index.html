@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>[BRAND_NAME] — EV Chargers Matched to Your Exact Vehicle</title>
+  <meta name="description" content="India-first universal EV charging discovery for 2W, 3W, and 4W. Compatibility-first, provenance-backed, free core discovery." />
+  <style>
+    :root {
+      --bg: #090A0C; --surface: #121418; --elevated: #1A1D22;
+      --text: #F5F6F7; --muted: #9299A3; --accent: #8AE0A3;
+      --warning: #F5B95C; --error: #F07878; --border: #272C33;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.55; }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+    header { border-bottom: 1px solid var(--border); background: var(--surface); }
+    nav { display: flex; justify-content: space-between; align-items: center; min-height: 64px; }
+    .brand { font-weight: 700; letter-spacing: -0.02em; }
+    .badge { display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; border: 1px solid var(--border); border-radius: 999px; background: var(--elevated); color: var(--warning); font-size: 12px; }
+    .hero { padding: 80px 0 64px; }
+    h1 { font-size: clamp(2rem, 4.5vw, 3.25rem); line-height: 1.1; margin: 16px 0; letter-spacing: -0.03em; max-width: 18ch; }
+    .lead { color: var(--muted); max-width: 56ch; font-size: 1.05rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; padding: 32px 0 64px; }
+    .card { border: 1px solid var(--border); border-radius: 14px; background: var(--surface); padding: 20px; }
+    .card h2 { font-size: 1rem; margin: 0 0 8px; }
+    .card p { margin: 0; color: var(--muted); font-size: 0.92rem; }
+    .tag-ok { color: var(--accent); font-family: ui-monospace, monospace; font-size: 12px; }
+    .tag-warn { color: var(--warning); font-family: ui-monospace, monospace; font-size: 12px; }
+    .tag-err { color: var(--error); font-family: ui-monospace, monospace; font-size: 12px; }
+    footer { border-top: 1px solid var(--border); padding: 28px 0; color: var(--muted); font-size: 13px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <nav>
+        <span class="brand">[BRAND_NAME]</span>
+        <span class="badge">Pre-Launch Preview · Not Live</span>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <span class="tag-ok">ANDROID-FIRST · 2W / 3W / 4W · FREE CORE DISCOVERY</span>
+      <h1>Know which EV charger actually fits before you ride.</h1>
+      <p class="lead">
+        India-first EV charger discovery built around variant-specific compatibility, honest freshness status,
+        clear tariffs, and community verification — with zero wallet lock-in in V1.
+      </p>
+    </section>
+    <section class="grid" aria-label="Core principles">
+      <article class="card">
+        <div class="tag-ok">COMPATIBLE · CAPPED kW</div>
+        <h2>Variant-specific matching</h2>
+        <p>Checks plug, AC/DC mode, power cap, voltage window, adapter/portable-charger needs, and access rules. Battery swap is modelled separately.</p>
+      </article>
+      <article class="card">
+        <div class="tag-warn">UNKNOWN != AVAILABLE</div>
+        <h2>Provenance &amp; freshness</h2>
+        <p>Every station displays its source, verification timestamp, and freshness state. Outdated or missing feeds are never shown as available.</p>
+      </article>
+      <article class="card">
+        <div class="tag-err">ZERO FAKE TRACTION</div>
+        <h2>Pilot hypotheses only</h2>
+        <p>Designed for all India; initial field-verification hypotheses are Jaipur, Kota, Jaipur–Kota corridor (NH 52), Delhi NCR, and Rajasthan.</p>
+      </article>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      [BRAND_NAME] placeholder brand (`UNVERIFIED` pending trademark &amp; domain review) · Pre-launch engineering preview · Legal/privacy notices pending counsel review.
+    </div>
+  </footer>
+</body>
+</html>

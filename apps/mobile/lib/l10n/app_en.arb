@@ -1,0 +1,476 @@
+{
+  "@@locale": "en",
+  "sampleDataBanner": "Sample data",
+  "sampleDataTag": "DEV_SEED_UNVERIFIED",
+  "sampleDataTooltip": "Fictional preview data for development only.",
+  "galleryTitle": "Component Gallery",
+  "gallerySubtitle": "Step 1: AMOLED tokens, status language, cards, markers, and state views",
+  "gallerySectionBadges": "Compatibility badges",
+  "gallerySectionAvailability": "Availability & freshness pills",
+  "gallerySectionButtons": "Buttons (48 dp minimum)",
+  "gallerySectionChips": "Chips & pills",
+  "gallerySectionMarkers": "Shape-coded map markers & clusters",
+  "gallerySectionCards": "Station cards",
+  "gallerySectionStates": "Data state views (9 states)",
+  "galleryStateSwitcherLabel": "Preview state",
+  "statusFitsYourEv": "Fits your EV",
+  "statusCheckConditions": "Check conditions",
+  "statusWontFit": "Won't fit",
+  "statusNotVerified": "Not verified",
+  "availabilityAvailableNow": "Available",
+  "availabilityUpdatedFormat": "{status} · updated {age}",
+  "@availabilityUpdatedFormat": {
+    "placeholders": {
+      "status": { "type": "String" },
+      "age": { "type": "String" }
+    }
+  },
+  "availabilityUpdateTimeUnknown": "{status} · update time unknown",
+  "@availabilityUpdateTimeUnknown": {
+    "placeholders": {
+      "status": { "type": "String" }
+    }
+  },
+  "availabilityOccupied": "Occupied",
+  "availabilityOutOfOrder": "Out of order",
+  "availabilityOffline": "Offline",
+  "availabilityUnknown": "Status unknown",
+  "availabilityStaleFormat": "Last reported {state}, {age}",
+  "@availabilityStaleFormat": {
+    "placeholders": {
+      "state": { "type": "String" },
+      "age": { "type": "String" }
+    }
+  },
+  "priceNotAvailable": "Price not available",
+  "feeNotAvailable": "Not available",
+  "pricePerKwhFormat": "₹{price}/kWh",
+  "@pricePerKwhFormat": {
+    "placeholders": {
+      "price": { "type": "String" }
+    }
+  },
+  "maxPowerFormat": "Up to {kw} kW",
+  "@maxPowerFormat": {
+    "placeholders": {
+      "kw": { "type": "String" }
+    }
+  },
+  "stationMaxPowerFormat": "Station max {kw} kW",
+  "@stationMaxPowerFormat": {
+    "placeholders": {
+      "kw": { "type": "String" }
+    }
+  },
+  "connectorMaxPowerFormat": "Connector max {kw} kW",
+  "@connectorMaxPowerFormat": {
+    "placeholders": {
+      "kw": { "type": "String" }
+    }
+  },
+  "distanceKmFormat": "{km} km",
+  "@distanceKmFormat": {
+    "placeholders": {
+      "km": { "type": "String" }
+    }
+  },
+  "addEvToCheckFit": "Add your EV to check fit",
+  "unverifiedSpecBadge": "Unverified",
+  "fastChargingDc": "Fast charging (DC)",
+  "standardChargingAc": "Standard charging (AC)",
+  "actionNavigate": "Navigate",
+  "actionSave": "Save",
+  "actionReport": "Report",
+  "actionFilters": "Filters",
+  "actionRetry": "Retry",
+  "actionOpenSettings": "Open settings",
+  "actionSearchManually": "Search manually",
+  "stateLoading": "Loading nearby chargers...",
+  "stateSkeleton": "Preparing charger list...",
+  "stateEmpty": "No matching chargers here. Try widening distance or clearing filters.",
+  "stateError": "Could not load chargers right now. Please try again.",
+  "stateOffline": "You're offline. Showing last saved data — live status may be outdated.",
+  "statePermissionDenied": "Location is off. Search by area or city to find chargers.",
+  "stateRetrying": "Retrying connection...",
+  "stateSuccess": "Showing updated charger status.",
+  "statePartial": "Some prices or connector details are unavailable from the source.",
+  "galleryRecenterTooltip": "Recenter map on current location",
+  "gallerySampleVehicleLabel": "Sample EV (4W)",
+  "galleryStaleAgeSample": "3 h ago",
+  "galleryLiveAgeSample": "2 min ago",
+  "galleryMarkerCompatibleLabel": "Fits your EV, up to 50 kW",
+  "galleryMarkerConditionalLabel": "Check conditions, up to 7 kW",
+  "galleryMarkerIncompatibleLabel": "Won't fit your EV",
+  "galleryMarkerUnknownLabel": "Not verified",
+  "galleryPreviewNoticeFormat": "Gallery preview: {action}",
+  "@galleryPreviewNoticeFormat": {
+    "placeholders": {
+      "action": { "type": "String" }
+    }
+  },
+  "clusterMarkerSemanticFormat": "{count} chargers in this area",
+  "@clusterMarkerSemanticFormat": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "filterCountSemanticFormat": "{label}, {count} active",
+  "@filterCountSemanticFormat": {
+    "placeholders": {
+      "label": { "type": "String" },
+      "count": { "type": "int" }
+    }
+  },
+  "availabilityStateAvailable": "available",
+  "availabilityStateOccupied": "occupied",
+  "mapPlaceholderLabel": "Map preview unavailable",
+  "mapPlaceholderDebugFormat": "Debug · {lat}, {lng} · Placeholder adapter",
+  "@mapPlaceholderDebugFormat": {
+    "placeholders": {
+      "lat": { "type": "String" },
+      "lng": { "type": "String" }
+    }
+  },
+  "mapPlaceholderSemantic": "Map preview showing {count} station markers",
+  "@mapPlaceholderSemantic": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "homeSetLocation": "Set location",
+  "homeNearYouLabel": "Near you",
+  "homeLocationServiceOff": "Turn on GPS to find chargers near you.",
+  "homeOsmEmptyNote": "No mapped chargers found within 25 km on OpenStreetMap. Try searching another area.",
+  "homeSetLocationSheetTitle": "Set location",
+  "homeSetLocationHint": "Enter area or city",
+  "homeSetLocationClear": "Reset",
+  "homeSetLocationApply": "Use area",
+  "homeSearchHint": "Search",
+  "homeClearSearchTooltip": "Clear search",
+  "homeToggleListTooltip": "Switch to list view",
+  "homeToggleMapTooltip": "Switch to map view",
+  "homePreviewCloseTooltip": "Close station preview",
+  "homePreviewViewDetailsCta": "Details",
+  "navExpandTooltip": "Expand quick actions",
+  "navCollapseTooltip": "Collapse quick actions",
+  "navQuickActiveEvLabel": "Active EV",
+  "homeSheetTitleCount": "{count} nearby chargers",
+  "@homeSheetTitleCount": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "homeClusterZoomNotice": "Cluster view preview — zoom and full clustering use the configured map provider.",
+  "homeNavExplore": "Explore",
+  "homeNavGarage": "Garage",
+  "homeNavSaved": "Saved",
+  "homeNavProfile": "Profile",
+  "homeNoApiConfigured": "Server URL is not configured yet. Connect an API endpoint to load live stations.",
+  "homeLocationChipSemantic": "Current area: {area}",
+  "@homeLocationChipSemantic": {
+    "placeholders": {
+      "area": { "type": "String" }
+    }
+  },
+  "stationDetailsTitle": "Station details",
+  "stationDetailsPriceSection": "Price breakdown",
+  "stationDetailsConnectorsSection": "Connectors",
+  "stationDetailsHoursSection": "Hours & access",
+  "stationDetailsSourceSection": "Source & reports",
+  "stationDetailsNoReports": "No driver reports yet.",
+  "stationDetailsNavigateCopied": "Directions coordinates copied ({lat}, {lng}). Opening external maps uses a platform launcher in release.",
+  "@stationDetailsNavigateCopied": {
+    "placeholders": {
+      "lat": { "type": "String" },
+      "lng": { "type": "String" }
+    }
+  },
+  "stationDetailsSaved": "Saved to your list.",
+  "stationDetailsUnsaved": "Removed from saved list.",
+  "stationDetailsSavedActive": "Saved",
+  "stationDetailsLastSynced": "Updated: {time}",
+  "@stationDetailsLastSynced": {
+    "placeholders": {
+      "time": { "type": "String" }
+    }
+  },
+  "stationDetailsSourceLabel": "Source: {source}",
+  "@stationDetailsSourceLabel": {
+    "placeholders": {
+      "source": { "type": "String" }
+    }
+  },
+  "stationDetailsHoursLabel": "Hours",
+  "stationDetailsAccessLabel": "Access",
+  "stationDetailsParkingLabel": "Parking",
+  "stationDetailsVehicleUnverifiedNote": "Your selected EV spec is marked Unverified. Confirm connector fit before travelling.",
+  "stationDetailsAddVehiclePrompt": "Add your EV to check if these connectors fit.",
+  "stationDetailsAddVehicleCta": "Add EV",
+  "stationDetailsCompatibilityTitle": "Compatibility",
+  "stationDetailsNotFound": "Station details are unavailable right now.",
+  "addVehicleTitle": "Add vehicle",
+  "addVehicleStepMake": "Make",
+  "addVehicleStepModel": "Model",
+  "addVehicleStepVariant": "Variant",
+  "addVehicleStepConfirm": "Confirm",
+  "addVehicleSearchMakeHint": "Search make",
+  "addVehicleSearchModelHint": "Search model",
+  "addVehicleSearchVariantHint": "Search variant",
+  "addVehicleNoMatches": "No matching vehicles found. Try a shorter search.",
+  "addVehicleCategoryTwoWheeler": "2-wheeler",
+  "addVehicleCategoryThreeWheeler": "3-wheeler",
+  "addVehicleCategoryFourWheeler": "4-wheeler",
+  "addVehicleVerificationLabel": "Spec status",
+  "addVehicleVerifiedBadge": "Verified",
+  "addVehicleConnectorsLabel": "Supported connectors",
+  "addVehicleMaxAcLabel": "Standard charging (AC)",
+  "addVehicleMaxDcLabel": "Fast charging (DC)",
+  "addVehicleNotListed": "Not available",
+  "addVehicleConfirmCta": "Use this EV",
+  "addVehicleSavedNotice": "Active EV updated: {name}",
+  "@addVehicleSavedNotice": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "addVehicleUnverifiedDisclaimer": "Vehicle specs shown here are marked Unverified. Check your owner's manual or charging port before relying on power ratings.",
+  "addVehicleStepProgress": "Step {current} of {total}: {label}",
+  "@addVehicleStepProgress": {
+    "placeholders": {
+      "current": { "type": "int" },
+      "total": { "type": "int" },
+      "label": { "type": "String" }
+    }
+  },
+  "devStateSwitcherTitle": "Dev state preview",
+  "devStateSwitcherTooltip": "Open dev-only state switcher",
+  "devToggleVehicleLabel": "Simulate EV selected on Home",
+  "devResetStateLabel": "Use repository state",
+  "filtersSheetTitle": "Filter chargers",
+  "filtersGroupCompatibility": "Compatibility",
+  "filtersGroupConnector": "Connector",
+  "filtersGroupPowerMode": "Charging speed (AC / DC)",
+  "filtersGroupMinPower": "Minimum power",
+  "filtersGroupAvailability": "Availability",
+  "filtersGroupOperator": "Operator",
+  "filtersGroupFreshness": "Data freshness",
+  "filtersAnyPower": "Any",
+  "filtersMinPowerFormat": "{kw}+ kW",
+  "@filtersMinPowerFormat": {
+    "placeholders": {
+      "kw": { "type": "String" }
+    }
+  },
+  "filtersNoConnectors": "No connector options available yet.",
+  "filtersNoOperators": "No operator options available yet.",
+  "filtersClearAll": "Clear all",
+  "filtersApplyCount": "Apply ({count})",
+  "@filtersApplyCount": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "freshnessLive": "Live",
+  "freshnessRecentlyUpdated": "Recently updated",
+  "freshnessOutdated": "Outdated",
+  "freshnessUserReported": "Driver reported",
+  "freshnessUnverified": "Unverified",
+  "searchScreenTitle": "Search chargers",
+  "searchRecentTitle": "Recent searches",
+  "searchClearRecent": "Clear",
+  "searchResultsCount": "{count} matching chargers",
+  "@searchResultsCount": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "connectorSheetTitle": "Connector details",
+  "connectorSheetSpeedLabel": "Speed type",
+  "connectorSheetPowerLabel": "Maximum power",
+  "connectorSheetCompatibilityLabel": "Compatibility",
+  "connectorSheetAvailabilityLabel": "Current status",
+  "connectorSheetNotesLabel": "Notes",
+  "connectorSheetTapHint": "Tap a connector for details",
+  "tariffSheetTitle": "Tariff breakdown",
+  "tariffSheetViewAction": "View breakdown",
+  "tariffSheetDisclaimer": "Prices may change at the charger. Confirm the final rate on the station display before starting.",
+  "savedTitle": "Saved stations",
+  "savedEmptyMessage": "No saved stations yet. Save chargers from station details for quick access.",
+  "savedBrowseCta": "Browse chargers",
+  "savedGuestSyncBanner": "Sign in to sync saved stations across devices. Stations saved now stay on this device for this session.",
+  "savedSignInCta": "Sign in",
+  "savedRemoveTooltip": "Remove {name} from saved",
+  "@savedRemoveTooltip": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "savedRemovedNotice": "Removed {name} from saved.",
+  "@savedRemovedNotice": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "savedUndoAction": "Undo",
+  "splashTagline": "Know if a charger fits before you go.",
+  "splashContinueCta": "Continue",
+  "welcomeSignInCta": "Sign in with mobile",
+  "welcomeGuestCta": "Continue as guest",
+  "welcomeIntroCta": "How it works",
+  "welcomeLanguageCta": "Language: English",
+  "introTitle1": "Check if a charger fits your EV",
+  "introBody1": "See a clear badge — Fits your EV, Check conditions, Won't fit, or Not verified — before leaving home.",
+  "introTitle2": "Honest status & freshness",
+  "introBody2": "Availability stays separate from compatibility. Stale or unknown chargers are never marked available.",
+  "introTitle3": "Plain prices, no hidden zero",
+  "introBody3": "See ₹/kWh in clear tabular numbers. Missing prices always read \"Price not available\".",
+  "introSkipCta": "Skip",
+  "introNextCta": "Next",
+  "introDoneCta": "Get started",
+  "introStepIndicator": "Slide {current} of {total}",
+  "@introStepIndicator": {
+    "placeholders": {
+      "current": { "type": "int" },
+      "total": { "type": "int" }
+    }
+  },
+  "languageTitle": "Choose language",
+  "languageEnglish": "English",
+  "languageEnglishNote": "Fully translated",
+  "languageOnlyTranslatedNote": "Only fully translated languages are offered here. Additional Indian languages will appear once translations are complete.",
+  "locationTitle": "Find nearby chargers",
+  "locationHeadline": "Foreground location only",
+  "locationBody": "Your location is used only while the app is open to rank nearby stations. Zero background tracking. You can search manually instead.",
+  "locationAllowCta": "Allow while using app",
+  "locationManualCta": "Search manually instead",
+  "loginTitle": "Sign in",
+  "loginPhoneLabel": "Mobile number (+91)",
+  "loginPhoneHint": "98765 43210",
+  "loginPhoneError": "Enter a valid 10-digit Indian mobile number.",
+  "loginSendOtpCta": "Send OTP",
+  "loginGuestLink": "Skip sign-in and continue as guest",
+  "loginTermsNote": "Terms & Privacy: [TBD: REQUIRES HUMAN VERIFICATION]",
+  "otpTitle": "Verify code",
+  "otpSandboxBanner": "Sandbox OTP mode — no real SMS is sent. Use any 6-digit test code in dev preview.",
+  "otpSentTo": "Enter the 6-digit code for {phone}",
+  "@otpSentTo": {
+    "placeholders": {
+      "phone": { "type": "String" }
+    }
+  },
+  "otpCodeHint": "6-digit code",
+  "otpInvalidError": "Enter all 6 digits.",
+  "otpVerifyCta": "Verify code",
+  "otpResendCta": "Resend code",
+  "otpResentNotice": "New sandbox OTP requested.",
+  "profileSetupTitle": "Set up your profile",
+  "profileSetupSubtitle": "Add a name if you'd like — you can skip and start browsing right away.",
+  "profileSetupNameLabel": "Display name (optional)",
+  "profileSetupNameHint": "Your name",
+  "profileSetupLegalNote": "By continuing, you acknowledge draft terms and privacy policy: [TBD: REQUIRES HUMAN VERIFICATION].",
+  "profileSetupContinueCta": "Continue",
+  "garageTitle": "My garage",
+  "garageAddCta": "Add EV",
+  "garageEmptyMessage": "No vehicles added yet. Add your EV to check which chargers fit.",
+  "garagePrimaryBadge": "Primary EV",
+  "garageSetPrimaryCta": "Set as primary",
+  "garagePrimaryUpdated": "Primary EV updated: {name}",
+  "@garagePrimaryUpdated": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "garageGuestSyncBanner": "Sign in to sync your garage across devices. Vehicles added now stay available for this session.",
+  "garageRemoveCta": "Remove vehicle",
+  "garageRemoveDialogTitle": "Remove this vehicle?",
+  "garageRemoveDialogBody": "This removes {name} from your garage list.",
+  "@garageRemoveDialogBody": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "garageCancelCta": "Cancel",
+  "garageConfirmRemoveCta": "Remove",
+  "garageRemovedNotice": "Removed {name} from garage.",
+  "@garageRemovedNotice": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "vehicleDetailTitle": "Vehicle details",
+  "vehicleDetailNotFound": "This vehicle is no longer in your garage.",
+  "vehicleDetailBackCta": "Back to garage",
+  "reportTitle": "Report an issue",
+  "reportCategoryLabel": "What is wrong?",
+  "reportCategoryNotWorking": "Not working",
+  "reportCategoryWrongPrice": "Wrong price",
+  "reportCategoryWrongConnector": "Wrong connector",
+  "reportCategoryClosedOrBlocked": "Closed or blocked",
+  "reportCategoryWrongLocation": "Wrong location",
+  "reportCategoryOther": "Other",
+  "reportNoteLabel": "Details (optional)",
+  "reportNoteHint": "Describe what you saw at the station",
+  "reportPhotoSectionTitle": "Photo evidence (optional)",
+  "reportPhotoPrivacyNote": "Location metadata (EXIF/GPS) is stripped before storage.",
+  "reportAddPhotoCta": "Add photo",
+  "reportRemovePhotoCta": "Remove photo",
+  "reportPhotoPlaceholderNotice": "Placeholder photo picker — attach native image_picker plugin once Flutter SDK is installed.",
+  "reportSubmitCta": "Submit report",
+  "reportSubmittingLabel": "Submitting report...",
+  "reportConfirmationTitle": "Report submitted",
+  "reportConfirmationBody": "Thank you for helping keep charging details accurate. Reports are reviewed before updating station info.",
+  "reportConfirmationRef": "Reference: {id}",
+  "@reportConfirmationRef": {
+    "placeholders": {
+      "id": { "type": "String" }
+    }
+  },
+  "reportViewHistoryCta": "View my reports",
+  "reportBackToStationCta": "Back to station",
+  "reportHistoryTitle": "My reports",
+  "reportHistoryEmpty": "You have not submitted any station reports yet.",
+  "reportHistoryPhotoTag": "Photo attached",
+  "reportGuestBanner": "Sign in to track your submitted reports across devices.",
+  "accountTitle": "Account",
+  "accountGuestLabel": "Guest session",
+  "accountLocationNote": "Foreground location only · zero background tracking",
+  "accountSectionPreferences": "Preferences & privacy",
+  "accountMenuReports": "My reports",
+  "accountMenuPrivacy": "Privacy & location",
+  "accountMenuLanguage": "Language",
+  "accountMenuSupport": "Support tickets",
+  "accountMenuTerms": "Terms & privacy notice",
+  "accountMenuDelete": "Delete account",
+  "accountMenuSignOut": "Sign out",
+  "accountSignOutDone": "Signed out to guest session.",
+  "privacyTitle": "Privacy & location",
+  "privacyLocationToggleTitle": "Allow location while using app",
+  "privacyLocationToggleSubtitle": "Ranks nearby chargers only when open. Zero background tracking.",
+  "privacyExportTitle": "Export my data",
+  "privacyExportSubtitle": "Request a copy of your account, garage, saved stations, and reports.",
+  "privacyExportCta": "Request data export",
+  "privacyExportQueued": "Data export requested.",
+  "privacyExportSignIn": "Sign in to export your account data.",
+  "termsTitle": "Terms & privacy",
+  "termsTbdBadge": "[TBD: REQUIRES HUMAN VERIFICATION]",
+  "termsDraftBody": "Final Terms of Service and Privacy Policy have not yet been approved by legal counsel. No legal claims are invented in this build.",
+  "deleteAccountTitle": "Delete account",
+  "deleteAccountWarning": "Deleting your account permanently removes your profile, garage, saved stations, and personal identifiers. Confirm carefully.",
+  "deleteAccountConfirmCheck": "I understand this action cannot be undone.",
+  "deleteAccountCta": "Delete my account",
+  "deleteAccountDialogTitle": "Confirm account deletion",
+  "deleteAccountDialogBody": "Proceed with deleting your account and signing out?",
+  "deleteAccountDone": "Account deletion requested. Returned to guest session.",
+  "deleteAccountGuestNote": "Sign in first to manage or delete an account.",
+  "supportTitle": "Support",
+  "supportNewTicketTitle": "Create a support ticket",
+  "supportSubjectLabel": "Subject",
+  "supportSubjectHint": "Brief summary",
+  "supportMessageLabel": "Message",
+  "supportMessageHint": "Share what happened and any station details",
+  "supportValidationError": "Enter both a subject and a short message.",
+  "supportSubmitCta": "Submit ticket",
+  "supportSubmittedNotice": "Support ticket submitted.",
+  "supportHistoryTitle": "Your tickets",
+  "supportEmpty": "No support tickets yet."
+}

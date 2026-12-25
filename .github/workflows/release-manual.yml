@@ -1,0 +1,33 @@
+name: Production Release (Manual Only)
+
+on:
+  workflow_dispatch:
+    inputs:
+      target_env:
+        description: Target environment (must match GitHub environment protection)
+        required: true
+        type: choice
+        options:
+          - staging
+          - production
+      git_ref:
+        description: Verified tag or commit SHA to release
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  release-gate:
+    name: Manual Release Gate
+    runs-on: ubuntu-latest
+    environment: ${{ inputs.target_env }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.git_ref }}
+      - name: Remind release checklist
+        run: |
+          echo "Manual release requested for ${{ inputs.target_env }} @ ${{ inputs.git_ref }}"
+          echo "Confirm: OTP_PROVIDER!=sandbox in production, migrations backed up, signing keys in secret manager."
