@@ -62,7 +62,11 @@ jobs:
           node-version-file: .nvmrc
           cache: pnpm
       - run: pnpm install --frozen-lockfile
-      - run: pnpm -r --filter './packages/*' build
+      - name: Build workspace packages
+        run: |
+          pnpm --filter @evplatform/api exec tsc -p ../../packages/shared-types/tsconfig.json
+          pnpm --filter @evplatform/api exec tsc -p ../../packages/brand-config/tsconfig.json
+          pnpm --filter @evplatform/api exec tsc -p ../../packages/compatibility/tsconfig.json
       - run: pnpm verify:tokens
       - run: pnpm lint
       - run: pnpm typecheck
