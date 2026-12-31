@@ -69,12 +69,18 @@ jobs:
           pnpm --filter @evplatform/api exec tsc -p ../../packages/compatibility/tsconfig.json
       - run: pnpm verify:tokens
       - run: pnpm lint
-      - run: pnpm typecheck
+      - name: Typecheck workspace packages and apps
+        run: |
+          pnpm --filter @evplatform/api exec tsc -p ../../packages/shared-types/tsconfig.json --noEmit
+          pnpm --filter @evplatform/api exec tsc -p ../../packages/brand-config/tsconfig.json --noEmit
+          pnpm --filter @evplatform/api exec tsc -p ../../packages/compatibility/tsconfig.json --noEmit
+          pnpm --filter './apps/*' --if-present typecheck
       - run: pnpm test
         env:
           NODE_ENV: test
           OTP_PROVIDER: sandbox
           DATABASE_URL: postgresql://ev_ci:ci_ephemeral_password_only@127.0.0.1:5432/ev_platform_test
           REDIS_URL: redis://127.0.0.1:6379/0
-      - run: pnpm build
+      - name: Build apps
+        run: pnpm --filter './apps/*' --if-present build
       - run: pnpm audit --audit-level=high || echo "Review audit findings manually"
